@@ -1,6 +1,5 @@
 <html>
 <head>
-	<title>README</title>
 
 <style type="text/css">
 	#rt{text-align:right; color: #000000; font-weight: bold}
@@ -18,7 +17,7 @@
 </head>
 <center><H1>USeq</H1></center>
 <p>
-<h2>Disclaimer:</h2> This software is distributed with no warrantee or guarantee of fitness. See the open source <A HREF="license.txt">BSD License</A></b>.<p>
+<h2>Disclaimer:</h2> This software is distributed with no warrantee or guarantee of fitness. See the open source <A HREF="https://github.com/ARUP-NGS/USeq/tree/master/Documentation/USeqDocumentation/license.txt">BSD License</A></b>.<p>
 
 <h2>What is USeq?</h2>
 USeq is a collection of software tools for for both low and high level analysis of next generation sequencing datasets (e.g. Illumina, SOLiD, IonTorrent, PacBio...)
