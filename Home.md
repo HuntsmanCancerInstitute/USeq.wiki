@@ -1,1 +1,1 @@
-See the usage and application guides in the USeq_xxx/Documentation folder that is present in each release.
+See the usage and application guides in the USeq_xxx/Documentation folder that is part of each release.
